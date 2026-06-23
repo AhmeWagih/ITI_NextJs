@@ -1,0 +1,15 @@
+using page router 
+-----------------
+1- implement all the crud operations using mongoose and api folder
+2- put / post --> same component [ bonus : useActionState ]
+3- authentication [nextauth] --> github + facebook + google signin/signout
+4- has session --> use all the crud operations + display all products
+   no session --> get /get by id + display one row of products 
+5- news/quotes in toasts using ssr
+6- ssg --> isr
+   -----------------------------------------------------------
+
+use app router 
+-------------
+1- implement routing + navbar [hide error component]
+2- get/get by id --> front + back using mongoose 
